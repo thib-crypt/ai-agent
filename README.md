@@ -272,19 +272,4 @@ codeai --help
 
 This will allow you to access the coding assistant CLI from anywhere on your system.
 
-## Publishing on GitHub
-
-Make sure to push your local repository to GitHub:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/thib-crypt/ai-agent.git
-git push -u origin main
-```
-
-
----
 
