@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Interface</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism-tomorrow.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-title">🤖 AI Agent Interface</h1>
+            <div class="header-controls">
+                <button id="new-conversation-btn" class="btn btn-primary">
+                    ➕ Nouvelle conversation
+                </button>
+                <div class="agent-selector">
+                    <label for="agent-select">Agent:</label>
+                    <select id="agent-select">
+                        <option value="default">Default</option>
+                    </select>
+                </div>
+                <div class="connection-status" id="connection-status">
+                    <span class="status-indicator disconnected"></span>
+                    Déconnecté
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Sidebar pour les conversations -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h3>💬 Conversations</h3>
+                    <button id="refresh-conversations" class="btn-icon" title="Actualiser">
+                        🔄
+                    </button>
+                </div>
+                <div class="conversations-list" id="conversations-list">
+                    <!-- Les conversations seront chargées ici -->
+                </div>
+            </aside>
+
+            <!-- Zone de chat principale -->
+            <main class="chat-area">
+                <div class="chat-header" id="chat-header">
+                    <div class="conversation-info">
+                        <span id="conversation-title">Nouvelle conversation</span>
+                        <small id="conversation-id"></small>
+                    </div>
+                    <div class="agent-status" id="agent-status">
+                        <span class="thinking-state idle">💤 En attente</span>
+                    </div>
+                </div>
+
+                <div class="messages-container" id="messages-container">
+                    <div class="welcome-message">
+                        <div class="welcome-content">
+                            <h2>👋 Bienvenue dans AI Agent Interface</h2>
+                            <p>Commencez une conversation avec l'agent IA. L'interface supporte :</p>
+                            <ul>
+                                <li>🔄 Streaming en temps réel via WebSockets</li>
+                                <li>🛠️ Exécution d'outils et suivi des états</li>
+                                <li>📝 Rendu Markdown avec syntaxe coloration</li>
+                                <li>💭 Visualisation des états de réflexion</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone de saisie -->
+                <div class="input-area">
+                    <div class="input-container">
+                        <div class="input-controls">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="use-tools" checked>
+                                <span class="checkmark"></span>
+                                Utiliser les outils
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="stream-mode" checked>
+                                <span class="checkmark"></span>
+                                Mode streaming
+                            </label>
+                        </div>
+                        <div class="message-input-container">
+                            <textarea 
+                                id="message-input" 
+                                placeholder="Tapez votre message ici..."
+                                rows="3"
+                            ></textarea>
+                            <button id="send-btn" class="send-btn">
+                                📤 Envoyer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Modal pour les détails des outils -->
+    <div id="tool-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Détails de l'outil</h3>
+                <button class="modal-close" id="modal-close">×</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Contenu dynamique -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

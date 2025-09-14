@@ -1,0 +1,18 @@
+{
+  "name": "coding-assistant-cli",
+  "path": "D:\\python\\ai-agent\\coding-assistant-cli",
+  "project_type": "python",
+  "description": "",
+  "version": "1.0.0",
+  "main_language": "python",
+  "languages": [
+    "python"
+  ],
+  "dependencies": {},
+  "entry_points": [
+    "coding_assistant\\cli\\main.py"
+  ],
+  "config_files": [
+    "pyproject.toml"
+  ]
+}

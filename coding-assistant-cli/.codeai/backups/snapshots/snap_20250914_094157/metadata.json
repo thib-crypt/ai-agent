@@ -1,0 +1,34 @@
+{
+  "id": "snap_20250914_094157",
+  "timestamp": 1757835717.485665,
+  "description": "Initial project backup",
+  "backup_type": "manual",
+  "status": "created",
+  "file_count": 17,
+  "total_size": 213135,
+  "checksum": "b7ed5c28a9908883",
+  "metadata": {
+    "project_root": "D:\\python\\ai-agent\\coding-assistant-cli",
+    "created_by": "backup_manager",
+    "version": "1.0.0"
+  },
+  "files": [
+    "pyproject.toml",
+    "README.md",
+    "coding_assistant\\__init__.py",
+    "coding_assistant\\cli\\main.py",
+    "coding_assistant\\cli\\__init__.py",
+    "coding_assistant\\config\\coding_config.py",
+    "coding_assistant\\config\\__init__.py",
+    "coding_assistant\\core\\backup_manager.py",
+    "coding_assistant\\core\\project_context.py",
+    "coding_assistant\\core\\session_manager.py",
+    "coding_assistant\\core\\__init__.py",
+    "coding_assistant\\tools\\code_analysis.py",
+    "coding_assistant\\tools\\file_operations.py",
+    "coding_assistant\\tools\\project_context.py",
+    "coding_assistant\\tools\\__init__.py",
+    "tests\\test_tools.py",
+    "tests\\__init__.py"
+  ]
+}
